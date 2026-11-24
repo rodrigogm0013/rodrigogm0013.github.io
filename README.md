@@ -7,9 +7,9 @@ Página de portafolio en GitHub Pages. Muestra 5 proyectos de ejemplo bajo
 Noreste (datos de ejemplo, empresas anonimizadas) y 2 controles en Excel
 (datos ficticios, sin información confidencial de SABIC):
 
-1. **Estudio del Trabajo — Optimización de la medición de niveles en tanques (TMG)** — `04-estudio-del-trabajo/`
-2. **Cadena de Suministro — Análisis de errores en facturas con Pareto y PHVA (SABIC)** — `05-cadena-de-suministro/`
-3. **Sistemas Productivos — Mejora del proceso de retorno de autotanques (TMG Combustibles)** — `06-sistemas-productivos/`
+1. **Estudio del Trabajo — Optimización de la medición de niveles en tanques (TMG)** — `04-estudio-del-trabajo/` (caso en PDF + Excel de muestra: estudio de tiempos y análisis financiero)
+2. **Cadena de Suministro — Análisis de errores en facturas con Pareto y PHVA (SABIC)** — `05-cadena-de-suministro/` (caso en PDF + Excel de muestra: datos, Pareto, PHVA y resultados)
+3. **Sistemas Productivos — Mejora del proceso de retorno de autotanques (TMG Combustibles)** — `06-sistemas-productivos/` (caso en PDF + Excel de muestra: estudio de tiempos, capacidad y resultados)
 4. **Control de Inventarios Digital en Excel** — `01-inventarios/`
 5. **Control de Facturas y Proveedores — Cuentas por Pagar** — `03-cuentas-por-pagar/`
 
